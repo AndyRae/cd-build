@@ -227,7 +227,7 @@ services:
 
   # Bunny 
   omop-db:
-    image: postgres:18
+    image: postgres:19
     ports:
       - 5432:5432
     environment:
