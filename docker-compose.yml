@@ -235,7 +235,7 @@ services:
       POSTGRES_DB: omop
 
   omop-lite:
-    image: ghcr.io/health-informatics-uon/omop-lite:0.10.1
+    image: ghcr.io/health-informatics-uon/omop-lite:0.10.2
     depends_on:
       - omop-db
     environment:
